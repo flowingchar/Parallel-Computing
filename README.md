@@ -12,7 +12,7 @@ Hopefully it would stay unbound of this single course and spread over various co
 
 Asst1: Linux archlinux 7.2.14-arch1-1 #1 SMP PREEMPT_DYNAMIC Fri, 30 Oct 2026 14:32:40 +0000 x86_64 GNU/Linux
 
-Asst2~4: Perhaps on a certain docker config.
+Asst2~4: WSL2
 
 ## Dir Structure
 
